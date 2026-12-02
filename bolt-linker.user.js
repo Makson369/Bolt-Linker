@@ -13,9 +13,9 @@
 // @run-at       document-end
 // @connect      docs.google.com
 // @connect      googleusercontent.com
-// @homepageURL  https://github.com/Makson369/bolt-linker
-// @updateURL    https://raw.githubusercontent.com/Makson369/bolt-linker/main/bolt-linker.user.js
-// @downloadURL  https://raw.githubusercontent.com/Makson369/bolt-linker/main/bolt-linker.user.js
+// @homepageURL  https://github.com/Makson369/Bolt-Linker
+// @updateURL    https://raw.githubusercontent.com/Makson369/Bolt-Linker/main/bolt-linker.user.js
+// @downloadURL  https://raw.githubusercontent.com/Makson369/Bolt-Linker/main/bolt-linker.user.js
 // ==/UserScript==
 
 /*

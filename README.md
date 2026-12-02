@@ -5,7 +5,7 @@ Tampermonkey-скрипт: швидко відкриває сторінку ре
 ## Встановлення
 
 1. Встанови [Tampermonkey](https://www.tampermonkey.net/).
-2. Відкрий [bolt-linker.user.js (raw)](https://raw.githubusercontent.com/Makson369/bolt-linker/main/bolt-linker.user.js) — Tampermonkey запропонує встановити.
+2. Відкрий [bolt-linker.user.js (raw)](https://raw.githubusercontent.com/Makson369/Bolt-Linker/main/bolt-linker.user.js) — Tampermonkey запропонує встановити.
 
 Оновлення підтягуються автоматично (Tampermonkey перевіряє `@updateURL`).
 
